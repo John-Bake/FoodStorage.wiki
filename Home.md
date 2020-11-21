@@ -1,5 +1,3 @@
-# Welcome to the FoodStorage wiki!
-
 # Project Milestones<br>
 
 ## Group Milestones
