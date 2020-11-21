@@ -1,0 +1,133 @@
+# Welcome to the FoodStorage wiki!
+
+## Food Storage Milestones
+### Group Milestones
+Milestones are due the Saturday 11:59pm MT of each week.
+
+### Week 08
+● All classes are created and in the repository with public methods and data created.  
+● The methods do not need to do anything at this time other than accept and return the
+expected data types to verify that everything will communicate with each other.  
+● Graphic interfaces are not necessary for this milestone.
+
+### Week 12
+● All classes are finished completely so that full product testing and debugging can begin
+this week.
+
+### Week 13
+● Testing is finished  
+● Project is submitted.
+
+***
+
+### DataEntry, StorageItem, StorageItemPresenter Class (Nathan)
+### Week 08
+● Group Milestone: All public methods and data are ready so that other classes can
+interact with this class.  
+● This class will create a new StorageItem class, store some preset data to it and then
+send that storageItem to the Database class.  
+● This class will call the Database class to get existing StorageItems. This will be used
+later for the autofill option on the entry form.  
+
+### Week 09
+● The user interface will be created and the data entered will be saved to the StorageItem
+class.  
+● The StoreItem class being given to the Database class will have user data instead of
+preset data now.  
+● DataValidation will be performed before the StorageItem is given to the Database class.
+● If an expiration date is not included, a default shelf life and expiration will be assigned.  
+
+### Week 10
+● Integration of a barcode / QR scanner will be completed.
+● Autofill will be added to the entry form. 
+
+### Week 11
+● The ability to import items from an external file will be added.  
+
+### Week 12
+● Group Milestone: All classes are finished completely so that full product testing and
+debugging can begin this week.  
+### Week 13
+● Group Milestone: Testing is finished and the project is submitted.
+
+***
+
+### InventoryList, ListPresenter, ExpireNotices Classes (Chad)
+### Week 08
+● Group Milestone: All public methods and data are ready so that other classes can
+interact with this class.  
+● The InventoryList class will call the Database class to get existing StorageItems and sort
+them according to the sort by method selected from ListPresenter. Default is to sort by
+expiration date. Alternative is a list of items sorted by food category.  
+● The ExpireNotices class gets the desired time the user would like to be notified before
+an item expires. This pref to passed to the dashboard and to setup notifications.  
+### Week 09
+● The user interface will be created for the list of items to be displayed on List Screen
+rough layout.
+● ExpiryNotices notification to user proof of concept completed.  
+### Week 10
+● Ability to edit items from the List Screen rough layout will be ready with buttons and
+linking to DataEntry class started.  
+● Setup ExpiryNotices likely using WorkManager API and an AlarmManager to process
+notifications even when app not running.  
+### Week 11
+● List Screen completed and fully linked with the DataEntry class.  
+● Link the ExpiryNotices alarms to expiring items in the Database.  
+### Week 12
+● Group Milestone: All classes are finished completely so that full product testing and
+debugging can begin this week.  
+### Week 13
+● Group Milestone: Testing is finished and the project is submitted.  
+
+### Dashboard, DashboardPresenter and FoodCategoryPresenter (Ricardo)
+### Week 08
+● Group Milestone: All public methods and data are ready so that other classes can
+interact with this class.  
+● These classes will have the skeleton process but will not display or calculate anything.  
+### Week 09
+● The classes will be able to get data from the StorageItem and the items will have its unit
+of measure, quantity and type of food but nothing will be displayed yet.  
+### Week 10
+● The FoodCategoryPresenter will be able to display the list from the user.  
+● The Dashboard should at least have a default pie chart if the user has not entered any
+items yet and will display default quantities.  
+● Dashboard will have the function that will get the data from the database and should be
+able to display a pie chart  
+### Week 11
+● The notifications with the expiration will be displayed in the same screen of the
+Dashboard.  
+● The dashboard will be able to get data from the user, and create and display the pie
+chart, and the expired notifications if any.  
+### Week 12
+● Group Milestone: All classes are finished completely so that full product testing and
+debugging can begin this week.  
+
+### Week 13
+● Group Milestone: Testing is finished and the project is submitted.  
+
+***
+
+### User, UserPresenter, FoodCategory, and Query (John)
+### Week 08
+● Group Milestone: All public methods and data are ready so that other classes can
+interact with this class.  
+
+### Week 09
+● A database will be created and linked to the project.  
+● The Query and FoodCategory classes are complete.  
+● The User and UserPresenter classes accept user input and provide a registration
+function.  
+
+### Week 10
+● Data is able to be transferred back and forth between the app and the database.  
+● The User and UserPresenter classes provide the login function with validation  
+
+### Week 11
+● User Login screen is complete. 
+
+### Week 12
+● Group Milestone: All classes are finished completely so that full product testing and
+debugging can begin this week.  
+
+### Week 13
+● Group Milestone: Testing is finished and the project is submitted.  
