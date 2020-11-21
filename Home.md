@@ -1,8 +1,8 @@
 # Welcome to the FoodStorage wiki!
 
-## Food Storage Milestones
+## Food Storage Milestones<br>
 
-### Group Milestones
+## Group Milestones
 Milestones are due the Saturday 11:59pm MT of each week.
 
 ### Week 08
@@ -21,7 +21,7 @@ this week.<br>
 
 ***
 
-### DataEntry, StorageItem, StorageItemPresenter Class (Nathan)
+## DataEntry, StorageItem, StorageItemPresenter Class (Nathan)
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
@@ -54,7 +54,7 @@ debugging can begin this week.<br>
 
 ***
 
-### InventoryList, ListPresenter, ExpireNotices Classes (Chad)
+## InventoryList, ListPresenter, ExpireNotices Classes (Chad)
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
@@ -88,7 +88,7 @@ debugging can begin this week.<br>
 
 ***
 
-### Dashboard, DashboardPresenter and FoodCategoryPresenter (Ricardo)
+## Dashboard, DashboardPresenter and FoodCategoryPresenter (Ricardo)
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
@@ -120,7 +120,7 @@ debugging can begin this week.<br>
 
 ***
 
-### User, UserPresenter, FoodCategory, and Query (John)
+## User, UserPresenter, FoodCategory, and Query (John)
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
