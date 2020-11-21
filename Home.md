@@ -1,6 +1,7 @@
 # Project Milestones<br>
 
 ## Group Milestones
+<details> <summary>Show Section</summary>
 Milestones are due the Saturday 11:59pm MT of each week.
 
 ### Week 08
@@ -16,10 +17,13 @@ this week.<br>
 ### Week 13
 - Testing is finished<br>
 - Project is submitted.<br>
+</details>
 
 ***
 
 ## DataEntry, StorageItem, StorageItemPresenter Class (Nathan)
+<details> <summary>Show Section</summary>
+
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
@@ -49,10 +53,13 @@ debugging can begin this week.<br>
 
 ### Week 13
 - Group Milestone: Testing is finished and the project is submitted.<br>
+</details>
 
 ***
 
 ## InventoryList, ListPresenter, ExpireNotices Classes (Chad)
+<details> <summary>Show Section</summary>
+
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
@@ -83,10 +90,13 @@ debugging can begin this week.<br>
 
 ### Week 13
 - Group Milestone: Testing is finished and the project is submitted.<br>
+</details>
 
 ***
 
 ## Dashboard, DashboardPresenter and FoodCategoryPresenter (Ricardo)
+<details> <summary>Show Section</summary>
+
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
@@ -115,10 +125,13 @@ debugging can begin this week.<br>
 
 ### Week 13
 - Group Milestone: Testing is finished and the project is submitted.<br>
+</details>
 
 ***
 
 ## User, UserPresenter, FoodCategory, and Query (John)
+<details> <summary>Show Section</summary>
+
 ### Week 08
 - Group Milestone: All public methods and data are ready so that other classes can
 interact with this class.<br>
@@ -142,3 +155,4 @@ debugging can begin this week.<br>
 
 ### Week 13
 - Group Milestone: Testing is finished and the project is submitted.<br>
+</details>
