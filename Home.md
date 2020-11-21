@@ -1,6 +1,6 @@
 # Welcome to the FoodStorage wiki!
 
-## Food Storage Milestones<br>
+# Project Milestones<br>
 
 ## Group Milestones
 Milestones are due the Saturday 11:59pm MT of each week.
