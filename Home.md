@@ -79,6 +79,8 @@ debugging can begin this week.
 ### Week 13
 ● Group Milestone: Testing is finished and the project is submitted.  
 
+***
+
 ### Dashboard, DashboardPresenter and FoodCategoryPresenter (Ricardo)
 ### Week 08
 ● Group Milestone: All public methods and data are ready so that other classes can
